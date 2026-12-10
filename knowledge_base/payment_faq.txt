@@ -1,0 +1,63 @@
+
+SHOPASSIST AI - PAYMENT FREQUENTLY ASKED QUESTIONS
+
+Q1. What payment methods are accepted?
+
+Customers can pay using:
+- Credit or Debit Cards.
+- Bank Transfers.
+- JazzCash.
+- Cash on Delivery (COD).
+
+Available payment methods may vary depending on the order and delivery location.
+
+Q2. What does Payment Pending mean?
+
+Payment Pending means the payment has not yet been confirmed in our system.
+
+Customers using bank transfers or digital wallets may experience a short verification delay.
+
+Q3. What should I do if my payment was deducted but my order shows Pending?
+
+Customers should:
+- Wait for the payment verification process.
+- Keep their transaction receipt.
+- Contact customer support if the status does not update.
+
+Customers should never share their passwords, PINs, or OTPs with anyone.
+
+Q4. Can I change my payment method after placing an order?
+
+Payment methods generally cannot be changed after order confirmation.
+
+Customers should contact support for assistance.
+
+Q5. Is Cash on Delivery available?
+
+Yes, Cash on Delivery is available in supported delivery locations.
+
+Customers pay the order amount when the package is delivered.
+
+Q6. How long do refunds take?
+
+Approved refunds are normally processed within 5-7 business days.
+
+The final credit time depends on the payment provider.
+
+Q7. Can I get a refund for a cancelled order?
+
+If payment was already collected, an eligible cancelled order can be refunded according to the Return and Refund Policy.
+
+Q8. Is it safe to make online payments?
+
+We recommend using trusted payment methods and never sharing sensitive payment credentials.
+
+ShopAssist support representatives will never ask customers for their passwords, PINs, or OTPs.
+
+Q9. What should I do if my payment fails?
+
+Customers should:
+- Check their available balance.
+- Verify their payment details.
+- Contact their bank or payment provider if necessary.
+- Try another available payment method.
